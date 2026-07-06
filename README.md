@@ -129,6 +129,8 @@ Table of Contents:
 - [taranjeet/awesome-gpts](https://github.com/taranjeet/awesome-gpts) (★1319 ) - A curated collection of community-created GPT models across various domains including AI, automobile, and business, providing a rich resource for discovering and utilizing diverse AI-powered tools.
 - [xxxily/hello-ai](https://github.com/xxxily/hello-ai) (★1184 JavaScript) - Hello-AI is a comprehensive project offering curated AI resources, free AI service recommendations, and community engagement to help users connect with and utilize artificial intelligence effectively.
 - [zukixa/cool-ai-stuff](https://github.com/zukixa/cool-ai-stuff) (★1057 ) - A curated repository listing free-to-use AI APIs and websites, organized by service tiers, providing a valuable resource for accessing diverse AI models and tools.
+- [ContinueWith](https://continuewith.ai) - Let visitors continue any website page inside ChatGPT, Claude, Gemini, Grok, Perplexity, Mistral, and other AI assistants in one click.
+
 
 
 ### Information about prompt engineering
